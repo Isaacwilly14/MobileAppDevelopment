@@ -1,3 +1,5 @@
+
+
 //fun main() {
 //    val a = 5
 //    val b = 0
@@ -166,13 +168,39 @@
 //data class User(val firstName: String, val lastName: String, val age: Int)
 
 //============================
-fun main() {
+//fun main() {
+//
+//    var text: String? = null
+//    text = "Name"
+//    text?.let {
+//        println(it)
+//    }
+//}
+//
+//data class User(val firstName: String, val lastName: String, val age: Int)
 
-    var text: String? = null
-    text = "Name"
-    text?.let {
-        println(it)
-    }
-}
+//===============================================THREADS===============================================================
+//import kotlin.concurrent.thread
+//
+//fun main(args: Array<String>) {
+//    println("Hello world! 1")
+//    println("Hello world! 2")
+//    println("Hello world! 3")
+//    println("Hello world! 4")
+//    println("Hello world! 5")
+//    thread {
+//        Thread.sleep(5000)
+//        println("Thread 2 has finished")
+//
+//    }
+//    println("Hello world! 6")
+//    println("Hello world! 7")
+//    println("Hello world! 8")
+//    println("Hello world! 9")
+//    println("Hello world! 10")
+//    println("Hello world! 11")
+//}
 
-data class User(val firstName: String, val lastName: String, val age: Int)
+//====================COROUTINES=============
+
+
